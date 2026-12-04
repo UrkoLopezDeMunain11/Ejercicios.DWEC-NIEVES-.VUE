@@ -13,7 +13,7 @@ export const useClientesStore = defineStore('clientes', () => {
 
   // Validar usuario y contraseña, la funcion que se ejecuta cuando le das al boton de iniciar sesion
   function login(id, password) {
-    // recorre el array de clientes para encontrarlo
+    // recorre el array de clientes para encontrarlo, fin es como el for , recorre todo el array
     const encontrado = clientes.value.find(
       (c) => c.id === id && c.password === password
     )
