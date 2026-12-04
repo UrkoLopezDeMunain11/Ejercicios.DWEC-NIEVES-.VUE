@@ -1,0 +1,20 @@
+- Para que me salga ese link para abrir la pagina web --> en la terminal poner --> nmp run dev    y aqui sale el link
+
+CREANDO EL RPOYECTO
+	1- npm init vue@latest
+	2-  Project name (target directory):
+ 	    EJ:Practica5.1ej(no te lo pone llo tienes que ppooner tu, el ombre que quieras)
+
+  	    Package name:
+            EJ.practica5-1ej(te lo pone de por si)
+	3- Use TypeScript?
+ 		NO
+	4- Para marcar ROUTER y PINIA con la TECLA ESPACIO cuando estas encima de ellos y cuadno esten marcados a enter para confirmar
+	5- No seleccionar nada
+	6- Skip all example...
+		NO
+	7- Hacer los pasos que te dice q te ha dado 
+		cd Practica5.1ej
+   		npm install
+   		npm run dev
+	8- LISTOOOOOO
